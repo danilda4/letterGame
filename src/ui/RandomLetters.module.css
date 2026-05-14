@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   align-items: center;
+}
+
+.letters {
+    display: flex;
+    gap: 40px;
+    font-size: 30px;
+}
