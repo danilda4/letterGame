@@ -10,7 +10,6 @@ export function PlayerButton({name, onAction}:Props) {
 
     const handleClick = () => {
         onAction()
-        //спросить об этом gemini
         setScore(prev => prev + 1)
     }
 
