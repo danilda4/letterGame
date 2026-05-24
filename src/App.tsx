@@ -1,4 +1,4 @@
-import {GetRandomLetters} from "./ui/RandomLetters.tsx";
+import {PlayingField} from "./ui/PlayingField.tsx";
 import styles from "./App.module.css"
 
 export function App() {
@@ -6,7 +6,7 @@ export function App() {
     return (
         <div className={styles.screen}>
             <div className={styles.container}>
-                <GetRandomLetters/>
+                <PlayingField/>
             </div>
         </div>)
 }

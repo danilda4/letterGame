@@ -1,0 +1,11 @@
+.base{
+    background-color: transparent;
+}
+
+.positive{
+    background-color: #c9ffc9;
+}
+
+.negative{
+    background-color: #ffb0b0;
+}
