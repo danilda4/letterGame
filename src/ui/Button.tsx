@@ -2,7 +2,7 @@ import styles from "./Button.module.css";
 
 type Props = {
     text: string
-    onAction: ()=> void | string
+    onAction: ()=> void
 }
 
 export function Button({text, onAction}: Props) {
