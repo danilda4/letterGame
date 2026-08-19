@@ -5,6 +5,7 @@ import {useWordValidation} from "./useWordValidation.tsx";
 import animalsDictionary from "../assets/animals.json"
 
 
+
 export function useGame() {
     const [score, setScore] = useState(0)
     const {startLetter, endLetter, setLetters, currentWord} = useLetters(animalsDictionary)
